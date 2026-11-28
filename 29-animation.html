@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        /* @keyframes myAnimi1 {
+            from {
+                background-color: red;
+                transform: translate(0,0);
+            }
+            to {
+                background-color: yellow;
+                transform: translate(300px,0);
+            }
+        } */
+
+        /* @keyframes myAnimi1 {
+            0% {
+                background-color: red;
+                transform: translate(0,0);
+            }
+            100% {
+                background-color: yellow;
+                transform: translate(300px,0);
+            }
+        } */
+
+        
+        @keyframes myAnimi1 {
+            0% {
+                background-color: red;
+                transform: translate(0px,0px);
+            }
+            25% {
+                background-color: yellow;
+                transform: translate(300px,0px);
+            }
+            50% {
+                background-color: purple;
+                transform: translate(300px,300px);
+            }
+            75% {
+                background-color: green;
+                transform: translate(0px,300px);
+            }
+            100% {
+                background-color: rgb(15, 3, 3);
+                transform: translate(0px,0px);
+            }
+        }
+
+        #div1 {
+            width: 100px;
+            height: 100px;
+            background-color: rgb(0, 255, 34);
+            
+            /* animation-name: myAnimi1;
+            animation-duration: 20s;
+            animation-delay: 2s;
+            animation-iteration-count: 3;
+            animation-direction: alternate;
+            animation-fill-mode: both; */
+
+            animation: myAnimi1 20s linear 2s 3 alternate both;
+        }
+    </style>
+
+</head>
+
+<body>
+    <div id="div1"></div>
+</body>
+
+</html>

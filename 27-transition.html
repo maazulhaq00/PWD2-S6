@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        #mydiv {
+            background-color: rgb(28, 1, 53);
+            width: 100px;
+            height: 100px;
+            /* transition-property: width;
+            transition-delay: 2s;
+            transition-duration: 5s;
+            transition-timing-function: ease-out; */
+
+            transition: width 2s, height 4s, background-color 8s;
+        }
+
+        #mydiv:hover {
+            background-color: yellow;
+            width: 300px;
+            height: 300px;
+        }
+
+        
+    </style>
+</head>
+<body>
+    <div id="mydiv"></div>
+</body>
+</html>
