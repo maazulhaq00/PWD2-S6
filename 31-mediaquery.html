@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        /* navbar */
+        #navbar {
+            text-align: center;
+            background-color: rgb(2, 2, 46);
+        }
+
+        #navbar a {
+            display: inline-block;
+            color: white;
+            text-decoration: none;
+            padding: 20px;
+        }
+
+        #navbar a:hover {
+            background-color: orange;
+            color: black;
+        }
+
+        @media screen and (max-width: 600px) {
+
+            #navbar a {
+                display: block;
+            }
+
+        }
+
+        /* conatiner */
+        .container {
+            margin: 20px;
+        }
+
+        .container .food {
+            background-color: rgb(233, 233, 167);
+            width: 20%;
+            padding: 10px 15px;
+            margin: 5px;
+            float: left;
+        }
+
+        .container .food img {
+            width: 100%;
+        }
+
+        .container .food h4 {
+            color: red;
+        }
+
+        .container .food button {
+            background-color: red;
+            color: yellow;
+            padding: 8px;
+            border: none;
+            border-radius: 5px;
+
+        }
+        .container .food button:hover {
+            background-color: rgb(119, 6, 6);
+        }
+
+        @media screen and (max-width: 850px) {
+            .container .food {
+                width: 40%;
+            }
+        }
+
+        @media screen and (max-width: 600px) {
+            .container .food {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav id="navbar">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+        <a href="#">Services</a>
+    </nav>
+
+    <div class="container">
+
+        <div class="food">
+            <img src="./images/burger1.jpg" alt="">
+            <h2>Zinger Burger </h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque sequi corrupti in.</p>
+            <h4>Rs. 500</h4>
+            <button>Order Now</button>
+        </div>
+        <div class="food">
+            <img src="./images/burger2.jpg" alt="">
+            <h2>Zinger Burger </h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque sequi corrupti in.</p>
+            <h4>Rs. 500</h4>
+            <button>Order Now</button>
+        </div>
+        <div class="food">
+            <img src="./images/burger3.jpg" alt="">
+            <h2>Zinger Burger </h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque sequi corrupti in.</p>
+            <h4>Rs. 500</h4>
+            <button>Order Now</button>
+        </div>
+        <div class="food">
+            <img src="./images/burger1.jpg" alt="">
+            <h2>Zinger Burger </h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque sequi corrupti in.</p>
+            <h4>Rs. 500</h4>
+            <button>Order Now</button>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
